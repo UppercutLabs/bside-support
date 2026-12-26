@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c0e12">
+<meta name="description" content="Restore missing passes, manage a career, scout your first boxer or contact the B-Side support team.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>B-Side player support | Uppercut Labs</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%230c0e12'/%3E%3Cpath d='M10 16H32L30 24H8Z' fill='%23deff43'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--ink:#0c0e12;--slate:#191d24;--white:#fbfcff;--muted:#c4c9d3;--acid:#deff43;--rule:#333941;--face:"Avenir Next Condensed","Helvetica Neue Condensed",Impact,"Arial Narrow",system-ui,sans-serif;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+body{margin:0;background:var(--ink);color:var(--muted);font:1rem/1.63 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-text-size-adjust:100%;overflow-wrap:break-word}
+.wrap{width:min(calc(100% - 44px),1060px);margin-inline:auto}
+a{color:var(--acid);text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--acid);outline-offset:4px}
+.skip{position:absolute;top:-10rem;left:1rem;z-index:3;padding:.6rem 1rem;background:var(--ink)}.skip:focus{top:1rem}
+nav,footer .wrap,.links,.logo{display:flex;align-items:center}
+nav,footer .wrap{justify-content:space-between;gap:18px;flex-wrap:wrap}
+nav{min-height:80px;padding-block:10px}.links{gap:clamp(1.15rem,3vw,2.4rem)}
+.links a{display:inline-flex;align-items:center;min-height:44px;color:var(--muted);font-size:.96rem;font-weight:650;text-decoration:none;border-bottom:3px solid transparent}
+.links a:hover,.links a[aria-current]{border-color:var(--acid);color:var(--white)}
+.logo,h1{font:italic 950 2.05rem/.98 var(--face);letter-spacing:-.055em;color:var(--white);text-transform:uppercase;text-decoration:none}
+.logo{min-height:44px}.logo i{display:block;width:.29em;background:var(--acid);height:.13em;transform:skewX(-13deg) translateY(.055em);margin-inline:.04em}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(110deg,#191e25,#13161b 60%,#202629);border-block:1px solid var(--rule)}
+.hero .wrap{position:relative;padding-block:clamp(2.1rem,5vw,3.65rem)}
+.hero svg{position:absolute;right:-5%;top:50%;transform:translateY(-50%);width:48%;height:100%;z-index:-1}
+.eyebrow{color:var(--acid);font:700 .78rem/1.35 var(--mono);text-transform:uppercase;letter-spacing:.12em}
+h1{font-size:clamp(2.55rem,6.6vw,5.75rem);margin:.14em 0 .18em;letter-spacing:-.045em}
+h2,h3,strong,b,summary{color:var(--white)}h2,h3{margin:0;line-height:1.2;letter-spacing:-.027em}
+h2{font-size:clamp(1.45rem,3.5vw,1.95rem)}h3{font-size:1.13rem}
+p{margin:.7rem 0 0}.hero p{margin:0;max-width:min(54ch,56%);font-size:1.075rem}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(270px,.54fr);align-items:start;gap:clamp(30px,5vw,72px);padding-block:clamp(2.15rem,5vw,4rem)}
+aside{border-top:3px solid var(--acid);padding:clamp(20px,2.2vw,28px);background:var(--slate);overflow-wrap:anywhere}
+aside h2{margin-top:8px;font-size:1.5rem}aside p{font-size:.97rem}aside a{font-weight:700}
+.cta{display:block;padding:.84rem 1.1rem;text-align:center;font-weight:800;color:var(--ink);background:var(--acid);margin-top:1.1rem;text-decoration:none;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.cta:focus-visible,.cta:hover{background:var(--white);text-decoration:underline}.small{font-size:.89rem}
+section[id]{scroll-margin-top:1rem}
+details{border-bottom:1px solid var(--rule)}details:first-of-type{margin-top:1rem;border-top:1px solid var(--rule)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:64px;padding:1rem 0;line-height:1.38;font-size:1.12rem;font-weight:700;list-style:none;cursor:pointer;letter-spacing:-.012em}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font:500 1.55rem/1 var(--mono);color:var(--acid)}
+details[open] summary::after{content:"−"}summary:hover{color:var(--acid)}
+.answer{padding:0 .75rem 1.3rem 0}.answer>:first-child{margin-top:0}
+ol{margin:0;padding-left:1.45rem}li{padding-left:.3rem}li+li{margin-top:.45rem}li::marker{color:var(--acid);font-weight:650}
+article section+section{border-top:1px solid var(--rule);margin-top:1.7rem;padding-top:1.7rem}
+article h2{font-size:1.42rem}article h3{margin-top:1.15rem}
+.index a{display:block;padding:.52rem 0;border-bottom:1px solid var(--rule);text-decoration:none;font-weight:550}.index a:hover{text-decoration:underline}.index .eyebrow{margin-bottom:.4rem}
+footer{border-top:1px solid var(--rule)}footer .wrap{padding-block:1.5rem;font-size:.9rem}footer a{color:var(--white)}
+@media(min-width:821px){.index{position:sticky;top:1.4rem}}
+@media(max-width:820px){.layout{grid-template-columns:minmax(0,1fr)}.index{grid-row:1}.index a{display:inline-block;border:none;padding:.4rem 1rem .4rem 0;text-decoration:underline}.hero svg{opacity:.43;right:-10%;width:54%}.hero p{max-width:70%}}
+@media(max-width:600px){.wrap{width:calc(100% - 36px)}nav{min-height:68px;gap:8px}.logo{font-size:1.68rem}.links a{font-size:.91rem}.links{gap:.98rem}
+.hero svg{width:80%;right:-33%;opacity:.18}.hero p{max-width:100%;font-size:1rem}.hero .wrap{padding-block:2.05rem}.eyebrow{font-size:.72rem}
+.layout{padding-block:2rem;gap:1.65rem}summary{font-size:1.06rem}.answer{padding-right:0}footer .wrap{gap:.85rem}}
+@media print{.hero svg,.index,.links,.skip,summary::after{display:none}body{color:#171717;background:white}.layout{display:block}h1,h2,h3,summary,strong,.logo,.eyebrow,a{color:black}details>*{display:block!important}aside{break-inside:avoid}.hero,aside,.cta{background:white}article section{break-inside:avoid}}
+@media(min-width:821px){h1{max-width:56%}}@media(max-width:360px){.logo{font-size:1.43rem}.links{gap:.8rem}.links a{font-size:.87rem}.wrap{width:calc(100% - 32px)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<nav class="wrap" aria-label="B-Side">
+<a class="logo" href="./" aria-label="B-Side support">B<i aria-hidden="true"></i>SIDE</a>
+<div class="links"><a href="./" aria-current="page">Support</a><a href="privacy/">Privacy</a></div>
+</nav>
+</header>
+<main id="main">
+<div class="hero"><div class="wrap"><svg viewBox="0 0 500 270" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+<defs><linearGradient id="mat" x2="0" y2="1"><stop stop-color="#454e55"/><stop offset="1" stop-color="#222832"/></linearGradient><pattern id="mesh" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(23)"><path d="M0 0v12" stroke="#deff43" opacity=".13" stroke-width="2"/></pattern></defs>
+<path d="M236 0H471L358 270H122Z" fill="url(#mesh)"/><path d="M199 0H206L91 270H84Z M188 0H191L76 270H73Z" fill="#deff43" opacity=".26"/>
+<g transform="translate(10 -4)"><path d="M27 154L243 87 473 151 262 258Z" fill="#0a0c10" stroke="#424950" stroke-width="2"/>
+<path d="M27 140L243 73 473 137 262 237Z" fill="url(#mat)" stroke="#596169" stroke-width="2"/>
+<path d="M66 139L244 84 434 137 261 216Z" fill="none" stroke="#a5adb0" stroke-opacity=".4"/>
+<g fill="none" stroke-linejoin="round" stroke-width="3"><path d="M28 122L243 60 471 120M28 103L243 42 471 101M28 84L243 23 471 82" stroke="#788088"/>
+<path d="M28 66L243 4 471 64" stroke="#a9b2bc"/></g>
+<path d="M236 2L244 0 251 2V74L244 77 236 74Z" fill="#15181c"/><path d="M236 2L244 5V77L236 74Z" fill="#77838d"/>
+<g transform="matrix(1 .348 -.9 .42 218 130)" fill="#deff43"><path d="M-20 -34H20L-2 34H-42ZM28 -34H40L18 34H6Z"/></g>
+<g fill="none" stroke-width="3"><path d="M28 123L261 215 471 120M28 104L261 190 471 101M28 85L261 165 471 82" stroke="#b1bac1"/><path d="M28 66L261 140 471 64" stroke="#deff43" stroke-width="4"/></g>
+<path d="M17 62L28 58 39 61V142L28 147 17 142Z" fill="#ff645b"/><path d="M17 62L28 67V147L17 142Z" fill="#9e342f"/>
+<path d="M459 60L471 56 482 60V140L471 145 459 140Z" fill="#64bcff"/><path d="M471 65L482 60V140L471 145Z" fill="#296396"/>
+<path d="M245 134L262 127 279 134V241L262 249 245 241Z" fill="#deff43"/><path d="M245 134L262 141V249L245 241Z" fill="#99b22b"/>
+<g stroke="#13161a" stroke-width="3"><path d="M252 205L272 197M252 197L272 189M252 189L272 181"/></g></g></svg>
+<div class="eyebrow">B-Side &nbsp; / &nbsp; iPhone &amp; iPad</div>
+<h1>Player support</h1>
+<p>Find your first fighter, pick up a career or restore a missing pass.</p>
+</div></div>
+<div class="wrap layout">
+<section aria-labelledby="common">
+<h2 id="common">Common questions</h2>
+<details open id="restore"><summary>How do I get a missing pass back?</summary>
+<div class="answer">
+<ol><li>Connect to the internet and check you’re using the same Apple Account you bought the pass with.</li>
+<li>Open the relevant pass screen. For Fighter Pass, go to <strong>My Boxer</strong> and choose <strong>Unlock My Boxer</strong>. For an Ultimate upgrade, open <strong>Ultimate Edition</strong>.</li>
+<li>Tap <strong>Restore purchases</strong> and wait for confirmation before trying to buy again.</li></ol>
+<p>If the pass still looks locked, check <a href="https://support.apple.com/en-gb/108096">Apple’s purchase guide</a> or email us. Restoring a pass restores access to features. Career saves are stored separately on your device.</p>
+</div></details>
+<details><summary>Where do I find my first boxer?</summary>
+<div class="answer"><p>If you picked <strong>From scratch</strong>, your stable starts empty. Choose <strong>Go scouting</strong> to compare four amateurs. Take a prospect on trial, then choose <strong>Join academy</strong> to develop them before signing a pro deal.</p><p>In your agency, tap the question mark in <strong>HQ</strong> to open the Playbook.</p></div></details>
+<details><summary>How do I save or change careers?</summary>
+<div class="answer"><p>In <strong>HQ</strong>, tap the stacked squares to save and return to your careers. Select the existing slot to continue. If the game asks to replace a career you want to keep, choose <strong>Cancel</strong>.</p><p>My Boxer has one separate save. B-Side has no cloud save service of its own. Before moving devices, check your <a href="https://support.apple.com/en-gb/108770">device backup</a>. If a save won’t load, leave the slot untouched and email us before deleting the app.</p></div></details>
+<details><summary>What can I play for free?</summary>
+<div class="answer"><p>Manage one agency with up to two pros for as many seasons as you like. You can coach amateurs and challenge for all four world titles. In <strong>My Boxer</strong>, the first three pro fights of each career are free.</p><p><strong>Promoter Pass</strong> adds agency slots and room for more pros. <strong>Fighter Pass</strong> continues My Boxer past the third pro fight. <strong>Ultimate Edition</strong> includes both passes, the universe editor, scenarios and more. Each purchase is a one-off payment.</p></div></details>
+<details><summary>Can I change or stop reminders?</summary>
+<div class="answer"><p>Tap the bell on the home screen or in <strong>HQ</strong>. In <strong>Career reminders</strong>, choose a local time and select <strong>All decisions</strong> or <strong>Fights only</strong>. Tap <strong>Turn off reminders</strong> to stop them.</p><p>A reminder is silent and only scheduled for an eligible decision after at least a day away. Your career stays paused.</p></div></details>
+<details><summary>How do I request a refund?</summary>
+<div class="answer"><p>Apple handles App Store payments and decides whether a purchase qualifies. Follow <a href="https://support.apple.com/en-gb/118223">Apple’s refund instructions</a> using the Apple Account that made the purchase.</p></div></details>
+</section>
+<aside aria-labelledby="contact"><div class="eyebrow">Uppercut Labs</div>
+<h2 id="contact">Still stuck?</h2>
+<p>Tell us which screen you were on, what you tapped and what happened. Include your iPhone or iPad model and software version.</p>
+<a class="cta" href="mailto:hello@uppercutlabs.co.uk?subject=B-Side%20support">Email support ↗</a>
+<p><a href="mailto:hello@uppercutlabs.co.uk">hello@uppercutlabs.co.uk</a></p>
+<p class="small">Hide personal details in screenshots. Never send a password, payment card details or a verification code.</p>
+</aside>
+</div>
+</main>
+<footer><div class="wrap"><span>© 2026 Uppercut Labs</span><a href="privacy/">B-Side privacy policy</a></div></footer>
+</body>
+</html>
+
